@@ -1,5 +1,3 @@
-# pompen-backend
-
 Backend built with the [Django](https://www.djangoproject.com/) framework.
 
 ## Development setup
