@@ -20,3 +20,44 @@ Projekt je razdeljen na sledeče dele:
 1. [kasperc](https://github.com/BNA-team/kasperc) - domensko specifični jezik
 
 > Wiki vsebuje navodila za vzpostavitev vsakega dela projekta.
+
+## Ključni primeri uporabe
+
+### Prijava v spletno aplikacijo
+
+1. Uporabnik odpre svoj najljubši spletni brskalnik in navigira na [pompen.pompen.com](pompen.pompen.com).
+1. Stran uporabnika preusmeri na `login/`.
+1. Uporabnik vnese svoje uporabniško ime in geslo.
+1. Uporabnik je ob kliku na "Login" prijavljen v spletno aplikacijo.
+
+### Pregled črpališč na zemljevidu
+
+1. Najprej uporabnik naredi vse korake opisane pri "Prijava v spletno aplikacijo".
+1. Uporabnik v zgornjem meniju izbere "Map".
+1. Uporabniku je prikazan zemljevid, ki vsebuje črpališča.
+
+### Realno-časovni prikaz črpališča
+
+1. Najprej uporabnik naredi vse korake opisane pri "Prijava v spletno aplikacijo".
+1. Nato uporabnik izbere črpališče.
+1. Uporabnik vidi vse podrobnosti o črpališču.
+
+### Dodajanje novega črpališča
+
+1. Najprej uporabnik naredi vse korake opisane pri "Prijava v spletno aplikacijo".
+1. Uporabnik zgoraj desno klikne na "Add pump".
+1. Izpolni vse podatke in stisne na "Save".
+1. Novo črpališče se nato doda na naslovno stran.
+
+### Urejanje obstoječega črpališča
+
+1. Najprej uporabnik naredi vse korake opisane pri "Realno-časovni prikaz črpališča".
+1. Uporabnik v spodnjem levem kotu stisne na "Edit" in spremeni podatke.
+1. Ko je zadovoljen s spremembami, stisne na "Save".
+1. Podatki črpališča se posodobijo.
+
+## Dokumentacija izvedenih lastnosti
+
+Dokumentacija posameznih lastnosti je vidna znotraj JIRA-e.
+
+![pompen jira](https://i.ibb.co/j8FwgJf/skraa.png)
